@@ -1,0 +1,51 @@
+project_id,project_name,program,cost_center,capex_type,owner,status,start_month,end_month,budget_total_eur
+P-2026-001,Network Rollout #01,Network Rollout,CC-4100,Construction,M. Yilmaz,In progress,1,11,693000.0
+P-2026-002,Network Rollout #02,Network Rollout,CC-4100,Hardware,L. Hoffmann,Planned,6,12,467000.0
+P-2026-003,Network Rollout #03,Network Rollout,CC-4100,Services,L. Hoffmann,In progress,2,7,1579000.0
+P-2026-004,Facilities #04,Facilities,CC-4500,Services,L. Hoffmann,In progress,4,7,582000.0
+P-2026-005,Network Rollout #05,Network Rollout,CC-4100,Construction,S. Wagner,In progress,2,11,727000.0
+P-2026-006,Data Center #06,Data Center,CC-4300,Construction,A. Becker,In progress,1,6,1571000.0
+P-2026-007,Facilities #07,Facilities,CC-4500,Construction,K. Schulz,Planned,3,12,412000.0
+P-2026-008,Engineering Tools #08,Engineering Tools,CC-4400,Services,K. Schulz,In progress,1,10,252000.0
+P-2026-009,Network Rollout #09,Network Rollout,CC-4100,Hardware,S. Wagner,In progress,1,11,2196000.0
+P-2026-010,Network Rollout #10,Network Rollout,CC-4100,Construction,K. Schulz,In progress,4,8,742000.0
+P-2026-011,Data Center #11,Data Center,CC-4300,Construction,K. Schulz,In progress,2,11,1214000.0
+P-2026-012,IT Infrastructure #12,IT Infrastructure,CC-4200,Hardware,M. Yilmaz,Planned,5,12,404000.0
+P-2026-013,Facilities #13,Facilities,CC-4500,Services,A. Becker,In progress,2,11,590000.0
+P-2026-014,Data Center #14,Data Center,CC-4300,Hardware,M. Yilmaz,In progress,4,8,619000.0
+P-2026-015,Engineering Tools #15,Engineering Tools,CC-4400,Services,M. Yilmaz,In progress,4,11,99000.0
+P-2026-016,Facilities #16,Facilities,CC-4500,Services,L. Hoffmann,Planned,5,9,304000.0
+P-2026-017,IT Infrastructure #17,IT Infrastructure,CC-4200,Hardware,A. Becker,In progress,5,10,222000.0
+P-2026-018,IT Infrastructure #18,IT Infrastructure,CC-4200,Services,A. Becker,Planned,6,11,405000.0
+P-2026-019,Engineering Tools #19,Engineering Tools,CC-4400,Software,K. Schulz,In progress,5,9,289000.0
+P-2026-020,Facilities #20,Facilities,CC-4500,Services,A. Becker,In progress,3,12,350000.0
+P-2026-021,Engineering Tools #21,Engineering Tools,CC-4400,Services,L. Hoffmann,In progress,1,11,228000.0
+P-2026-022,Network Rollout #22,Network Rollout,CC-4100,Services,L. Hoffmann,In progress,6,10,721000.0
+P-2026-023,IT Infrastructure #23,IT Infrastructure,CC-4200,Hardware,L. Hoffmann,In progress,5,11,491000.0
+P-2026-024,Network Rollout #24,Network Rollout,CC-4100,Construction,M. Yilmaz,In progress,3,12,906000.0
+P-2026-025,Facilities #25,Facilities,CC-4500,Services,A. Becker,On hold,1,6,555000.0
+P-2026-026,IT Infrastructure #26,IT Infrastructure,CC-4200,Services,M. Yilmaz,In progress,6,11,522000.0
+P-2026-027,Facilities #27,Facilities,CC-4500,Construction,K. Schulz,In progress,4,7,327000.0
+P-2026-028,Data Center #28,Data Center,CC-4300,Construction,A. Becker,In progress,4,10,637000.0
+P-2026-029,Data Center #29,Data Center,CC-4300,Hardware,L. Hoffmann,In progress,1,10,311000.0
+P-2026-030,Network Rollout #30,Network Rollout,CC-4100,Hardware,S. Wagner,In progress,2,6,1480000.0
+P-2026-031,Data Center #31,Data Center,CC-4300,Hardware,L. Hoffmann,In progress,6,11,1385000.0
+P-2026-032,Facilities #32,Facilities,CC-4500,Construction,J. Novak,Planned,5,10,198000.0
+P-2026-033,Network Rollout #33,Network Rollout,CC-4100,Construction,J. Novak,Planned,6,11,1381000.0
+P-2026-034,Network Rollout #34,Network Rollout,CC-4100,Hardware,J. Novak,In progress,6,8,2081000.0
+P-2026-035,Network Rollout #35,Network Rollout,CC-4100,Hardware,L. Hoffmann,Planned,2,7,694000.0
+P-2026-036,IT Infrastructure #36,IT Infrastructure,CC-4200,Hardware,A. Becker,Planned,3,9,746000.0
+P-2026-037,Facilities #37,Facilities,CC-4500,Construction,A. Becker,In progress,1,6,183000.0
+P-2026-038,Engineering Tools #38,Engineering Tools,CC-4400,Services,A. Becker,In progress,4,7,183000.0
+P-2026-039,Engineering Tools #39,Engineering Tools,CC-4400,Services,S. Wagner,Planned,3,12,294000.0
+P-2026-040,Facilities #40,Facilities,CC-4500,Construction,M. Yilmaz,In progress,6,11,215000.0
+P-2026-041,Network Rollout #41,Network Rollout,CC-4100,Services,A. Becker,In progress,5,12,520000.0
+P-2026-042,Facilities #42,Facilities,CC-4500,Construction,A. Becker,On hold,4,10,130000.0
+P-2026-043,IT Infrastructure #43,IT Infrastructure,CC-4200,Hardware,K. Schulz,In progress,1,10,423000.0
+P-2026-044,Facilities #44,Facilities,CC-4500,Construction,L. Hoffmann,In progress,2,10,340000.0
+P-2026-045,Facilities #45,Facilities,CC-4500,Services,S. Wagner,In progress,5,11,495000.0
+P-2026-046,Data Center #46,Data Center,CC-4300,Construction,M. Yilmaz,In progress,2,8,986000.0
+P-2026-047,Network Rollout #47,Network Rollout,CC-4100,Services,L. Hoffmann,In progress,1,9,554000.0
+P-2026-048,IT Infrastructure #48,IT Infrastructure,CC-4200,Hardware,S. Wagner,In progress,5,9,803000.0
+P-2026-049,Data Center #49,Data Center,CC-4300,Construction,L. Hoffmann,In progress,3,7,1218000.0
+P-2026-050,Facilities #50,Facilities,CC-4500,Services,K. Schulz,In progress,1,11,662000.0

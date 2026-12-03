@@ -1,0 +1,52 @@
+posting_date;document_no;project_id;vendor;cost_type;amount_eur
+2026-02-04;5100363;P-2026-025;Field Services Nord;Services;14612,89
+2026-02-27;5100081;P-2026-006;Tiefbau Weber;Construction;31876,48
+2026-02-04;5100079;  p-2026-006 ;Tiefbau Weber;Construction;40316,52
+2026-02-26;5100361;P-2026-025;Integra IT;Services;28789,46
+2026-02-24;5100099;P-2026-008;Consult Partners;Services;9005,50
+2026-02-28;5100407;P-2026-029;NordTech Systems;Hardware;8942,97
+2026-02-28;5100537;P-2026-043;Alpina Hardware;Hardware;12283,46
+2026-02-08;5100098;P-2026-008;Consult Partners;Services;7601,32
+2026-02-14;5100078;P-2026-006;Tiefbau Weber;Construction;129141,75
+2026-02-10;5100027;P-2026-003;Consult Partners;Services;40195,47
+2026-02-18;5100052;P-2026-005;Rheinbau AG;Construction;30398,80
+2026-02-10;5100406;;Alpina Hardware;Hardware;8532,95
+2026-02-23;5100180;P-2026-013;Field Services Nord;Services;41085,35
+2026-02-02;5100434;  p-2026-030 ;NordTech Systems;Hardware;133764,71
+2026-02-24;5100286;P-2026-021;Field Services Nord;Services;11427,08
+2026-02-05;5100559;P-2026-044;Tiefbau Weber;Construction;14456,62
+2026-02-05;5100627;P-2026-047;Field Services Nord;Services;8606,09
+2026-02-08;5100004;P-2026-001;Bau & Netz GmbH;Construction;55252,51
+2026-02-13;5100538;P-2026-043;NordTech Systems;Hardware;13564,53
+2026-02-23;5100628;P-2026-047;Integra IT;Services;10492,54
+2026-02-14;5100558;P-2026-044;Tiefbau Weber;Construction;12778,06
+2026-02-03;5100626;P-2026-047;Field Services Nord;Services;3003,50
+2026-02-10;5100432;P-2026-030;Alpina Hardware;Hardware;103225,83
+2026-02-13;5100536;  p-2026-043 ;Alpina Hardware;Hardware;4896,14
+2026-02-01;5100683;  p-2026-050 ;Integra IT;Services;7986,64
+2026-02-14;5100535;P-2026-043;Alpina Hardware;Hardware;5546,46
+2026-02-12;5100080;;Rheinbau AG;Construction;127046,44
+2026-02-27;5100051;P-2026-005;Tiefbau Weber;Construction;18008,77
+2026-02-11;5100158;P-2026-011;Rheinbau AG;Construction;33694,69
+2026-02-13;5100607;P-2026-046;Rheinbau AG;Construction;32097,93
+2026-02-11;5100100;P-2026-008;Consult Partners;Services;6978,85
+2026-02-26;5100028;P-2026-003;Consult Partners;Services;157829,54
+2026-02-20;5100684;P-2026-050;Consult Partners;Services;5074,77
+2026-02-06;5100466;P-2026-037;Rheinbau AG;Construction;11934,15
+2026-02-03;5100433;P-2026-030;Kraft Components;Hardware;151856,74
+2026-02-02;5100434;  p-2026-030 ;NordTech Systems;Hardware;133764,71
+2026-02-11;5100557;P-2026-044;Rheinbau AG;Construction;16741,12
+2026-02-13;5100536;  p-2026-043 ;Alpina Hardware;Hardware;4896,14
+2026-02-23;5100121;P-2026-009;Alpina Hardware;Hardware;257725,30
+2026-02-05;5100029;P-2026-003;Consult Partners;Services;59579,11
+2026-02-21;5100467;P-2026-037;Rheinbau AG;Construction;10148,35
+2026-02-14;5100682;;Field Services Nord;Services;5700,51
+2026-02-23;5100408;P-2026-029;Kraft Components;Hardware;7374,28
+2026-02-14;5100360;P-2026-025;Integra IT;Services;18354,59
+2026-02-08;5100004;P-2026-001;Bau & Netz GmbH;Construction;55252,51
+2026-02-24;5100053;P-2026-005;Rheinbau AG;Construction;13263,92
+2026-02-05;5100629;P-2026-047;Integra IT;Services;9599,49
+2026-02-26;5100157;  p-2026-011 ;Tiefbau Weber;Construction;75280,33
+2026-02-21;5100681;  p-2026-050 ;Integra IT;Services;15291,74
+2026-02-26;5100054;P-2026-005;Rheinbau AG;Construction;15694,61
+2026-02-15;5100362;P-2026-025;Consult Partners;Services;29559,16
